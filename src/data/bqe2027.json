@@ -1,0 +1,80 @@
+{
+  "evento": {
+    "nombre": "bQe 2027",
+    "subtitulo": "Temporada frente al mar",
+    "descripcion": "Pagina inicial para presentar la temporada, mostrar fechas principales y ordenar la venta de entradas.",
+    "fechaInicio": "2026-12-24",
+    "fechaFin": "2027-02-04",
+    "ubicacion": "Costa Atlantica, Argentina",
+    "imagenPrincipal": "/img/bqe-crowd-night.jpg",
+    "imagenSecundaria": "/img/bqe-logo-dj.jpg"
+  },
+  "organizador": {
+    "nombre": "BQE Producciones",
+    "instagram": "@bqebeach",
+    "email": "produccion@bqebeach.com"
+  },
+  "tickets": [
+    {
+      "id": "general",
+      "nombre": "General",
+      "precio": 15000,
+      "detalle": "Ingreso general al evento seleccionado."
+    },
+    {
+      "id": "vip",
+      "nombre": "VIP",
+      "precio": 28000,
+      "detalle": "Ingreso con sector preferencial."
+    },
+    {
+      "id": "temporada",
+      "nombre": "Temporada",
+      "precio": 95000,
+      "detalle": "Pase para varias fechas de la temporada."
+    }
+  ],
+  "fechas": [
+    {
+      "id": "apertura",
+      "fecha": "2026-12-24",
+      "titulo": "Apertura de temporada",
+      "hora": "23:30"
+    },
+    {
+      "id": "ano-nuevo",
+      "fecha": "2026-12-31",
+      "titulo": "Ano Nuevo bQe",
+      "hora": "23:55"
+    },
+    {
+      "id": "cierre",
+      "fecha": "2027-02-04",
+      "titulo": "Cierre de temporada",
+      "hora": "23:30"
+    }
+  ],
+  "flyers": [
+    {
+      "id": "flyer-apertura",
+      "titulo": "Apertura de temporada",
+      "fecha": "24/12",
+      "detalle": "Primer flyer de la temporada.",
+      "imagen": "/img/bqe-logo-dj.jpg"
+    },
+    {
+      "id": "flyer-ano-nuevo",
+      "titulo": "Ano Nuevo bQe",
+      "fecha": "31/12",
+      "detalle": "Fecha especial de fin de ano.",
+      "imagen": "/img/bqe-crowd-night.jpg"
+    },
+    {
+      "id": "flyer-cierre",
+      "titulo": "Cierre de temporada",
+      "fecha": "04/02",
+      "detalle": "Ultima noche de la temporada.",
+      "imagen": "/img/bqee.jpg"
+    }
+  ]
+}
